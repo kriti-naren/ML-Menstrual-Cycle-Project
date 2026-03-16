@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink">#FDDDE6</color>
+    <color name="red">#C21E56</color>
+    <color name="seashell">#FFF5EE</color>
+    <color name="purple">#DE7AC9</color>
+    <color name="orange">#FC5E70</color>
+    <color name="ivory">#fbeaf3</color>
+</resources>
